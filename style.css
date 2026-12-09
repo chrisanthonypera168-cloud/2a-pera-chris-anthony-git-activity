@@ -1,0 +1,38 @@
+body{
+    background-color: rgb(red green blue / alpha);
+    with: 100%;
+}
+
+hi{
+    color:pink;
+    font-weight: bold;
+
+}
+
+li{
+    color:green;
+    font-size: large;
+}
+
+table {
+    th,
+    td, {
+
+    }
+    border: 1px solid black;
+}
+
+.authour{
+    width:120%;
+
+}
+.authour{
+    width:250%;
+}
+
+.authour{
+    width:100%;
+}
+.reason{
+    width:120%;
+}
